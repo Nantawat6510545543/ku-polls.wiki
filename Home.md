@@ -18,8 +18,8 @@ This is a wiki containing documentation for KU Polls
 
 ## Project Board
 
-* [Backlog](https://github.com/users/Nantawat6510545543/projects/3/views/1)
 * [Iteration 1](https://github.com/users/Nantawat6510545543/projects/3/views/3)
 * [Iteration 2](https://github.com/users/Nantawat6510545543/projects/3/views/4)
 * [Iteration 3](https://github.com/users/Nantawat6510545543/projects/3/views/5)
 * [Iteration 4](https://github.com/users/Nantawat6510545543/projects/3/views/6)
+* [Backlog](https://github.com/users/Nantawat6510545543/projects/3/views/1)
