@@ -15,4 +15,4 @@ This is a wiki containing documentation for KU Polls
 
 ## Project Board
 
-* [Iteration 1 Task Board](../../projects/3)
+* [Iteration 1 Task Board](../../projects/3/views/3)
