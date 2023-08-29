@@ -28,16 +28,16 @@ and voting or modifying an existing vote is not allowed after
 the closing date, but the poll or survey and results can be
 viewed after the closing date.
 
-Alternative Products and Solutions
+## Alternative Products and Solutions
 
 There are other free web-based applications for conducting polls and surveys.
 Two such products are:
 
 * Google Forms can have several types of questions, including multiple choice, matrix, short answer, and free-form long answer. The form owner can manually enable or disable collecting responses and limit the scope to a Google organization.
 
-Survey Monkey claims to be the world's most popular application for online surveys. It offers a wide variety of forms and templates, including event registration, feedback forms, and evaluation forms.
+* Survey Monkey claims to be the world's most popular application for online surveys. It offers a wide variety of forms and templates, including event registration, feedback forms, and evaluation forms.
 
-These both have limitations or unwanted features.
+* These both have limitations or unwanted features.
 
 * Google Forms is clumsy, and a returning visitor cannot see his previously submitted choices, but he can submit new choices if the form settings are set to allow it. Google Forms do not have a setting for automatic start and end dates; the form creator must manually enable or disable responses.
 
