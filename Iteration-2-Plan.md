@@ -16,8 +16,8 @@ This iteration aims to improve the Polls App by adding voting controls, better n
 1. The poll has an end date.
 2. Navigation and access are improved.
 3. The URLs of unpublished polls will be redirected.
-4. Separation of sensitive configuration data for security
-5. Apps have unit tests with automatic execution on GitHub.
+4. Application has separation of sensitive configuration data for security.
+5. Application has unit tests with automatic execution on GitHub.
 
 ## Tasks
 All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/Nantawat6510545543/projects/3/views/4).
