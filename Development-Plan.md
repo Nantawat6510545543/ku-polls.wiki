@@ -41,6 +41,14 @@ At the start of each iteration, the project pland and project requirements are r
 |:---------:|-----------|
 |     1     | Application displays a list of active polls and allows voting on each poll. |
 |           | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
+|     2     | The poll has an end date. |
+|           | Navigation and access are improved. |
+|           | The URLs of unpublished polls will be redirected. |
+|           | Application has separation of sensitive configuration data for security. |
+|           | Application has unit tests with automatic execution on GitHub. |
+|     3     | |
+|     4     | |
+
 
 ## Technology and Tools
 
