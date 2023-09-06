@@ -1,6 +1,9 @@
 ## Goal
 
 ## Features
+1. Write installation instructions for the application.
+2. Add “How to Run” instructions that include using the virtual env.
+3. Review and cleanup all code.
 
 ## Milestone
 
