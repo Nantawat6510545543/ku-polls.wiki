@@ -8,6 +8,8 @@
 5. Add a link to “Login” or “Logout” to the polls index page.
 
 ## Milestone
+1. User can log in and out.
+2. Users that are logged in can cast one vote per poll and may modify their vote in a poll later.
 
 ## Tasks
 All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/Nantawat6510545543/projects/3/views/6).
