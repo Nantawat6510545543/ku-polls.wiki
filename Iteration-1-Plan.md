@@ -14,5 +14,12 @@ A workable web app that displays poll questions and allows visitors to select a 
 1. Application displays a list of active polls and allows voting on each poll.
 2. The application displays the total number of "votes" for each choice in a poll. The outcomes are persistent across restarts.
 
+## Acceptance Criteria
+1. On the home page, users may examine a collection of poll questions.
+2. When a user clicks on a poll question, a page with the question and options is displayed.
+3. The user may choose a decision and then click Vote to cast their vote.
+4. The user sees the overall votes for each option after voting. updated
+5. Administrator users have the ability to add, amend, and remove polls. Poll data is persistent across program restarts.
+
 ## Tasks
 All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Nantawat6510545543/projects/3/views/3).
