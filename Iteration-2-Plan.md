@@ -19,7 +19,7 @@ This iteration aims to improve the Polls App by adding voting controls, better n
 4. Application has separation of sensitive configuration data for security.
 5. Application has unit tests with automatic execution on GitHub.
 
-## 
+## Acceptance Criteria
 1. Start and finish dates are fields in the poll model.
 2. The polling model provides procedures to determine if voting is permitted.
 3. The results page has clearly improved.
