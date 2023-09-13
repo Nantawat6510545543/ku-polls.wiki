@@ -12,7 +12,11 @@
 2. Users that are logged in can cast one vote per poll and may modify their vote in a poll later.
 
 ## Acceptance Criteria
-1.
+1. There is a navigation bar with the buttons "Login," "Logout," and "Register."
+2. Users with and without authentication can access poll results.
+3. Unauthenticated users who attempt to vote are prompted by a window to log in or register.
+4. Authenticated users can only vote once each poll, but they can see their prior vote when they vote again.
+5. During the voting session, authenticated users have the option to modify their vote.
 
 ## Tasks
 All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/Nantawat6510545543/projects/3/views/6).
