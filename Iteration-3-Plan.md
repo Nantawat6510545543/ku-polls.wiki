@@ -12,7 +12,7 @@
 2. Users that are logged in can cast one vote per poll and may modify their vote in a poll later.
 
 ## Acceptance Criteria
-1. There is a navigation bar with the buttons "Login," "Logout," and "Register."
+1. There is navigation to "Log in", "Log out" and "Register".
 2. Users with and without authentication can access poll results.
 3. Unauthenticated users who attempt to vote are prompted by a window to log in or register.
 4. Authenticated users can only vote once each poll, but they can see their prior vote when they vote again.
