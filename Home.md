@@ -9,6 +9,8 @@ This is a wiki containing documentation for KU Polls
 
 * [[Development Plan]]
 
+* [[Domain Model]]
+
 ## Iteration Plans
 
 * [[Iteration 1 Plan]]
