@@ -13,7 +13,7 @@ The ku-polls project's domain model is vividly illustrated in the accompanying i
 
 - `Choice`: Here, we have an entity that signifies the options or selections users can choose from within a poll question. Intrinsically linked to a `Question`, it features attributes like 'choice_text' and diligently keeps track of the votes it accumulates, facilitated by the interconnected `Vote` model.
 
-- `Question`: This entity embodies a poll query that users can actively participate in. Additionally, it boasts function  to determine whether the question is open for voting or has already concluded.
+- `Question`: This entity embodies a poll query that users can actively participate in. Additionally, it boasts function to determine whether the question is open for voting or has already concluded.
 
 # Interrelations Among Entities
 
@@ -21,5 +21,5 @@ The interplay among these entities is essential to comprehend the dynamics of th
 
 - A `Question` can encompass multiple `Choices`, establishing a one-to-many relationship.
 - A `Choice` is inherently linked to a single parent `Question`.
-- `Vote` are inextricably tied to both a specific `Choice` and a particular  `User`, effectively capturing the identity of the voter and the choice they endorsed.
+- `Vote` are inextricably tied to both a specific `Choice` and a particular `User`, effectively capturing the identity of the voter and the choice they endorsed.
 - A `User` can cast multiple `Votes` across a diverse array of `Choices` and `Questions`, reflecting their active participation in the polling system.
