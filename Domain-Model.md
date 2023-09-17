@@ -19,7 +19,7 @@ The ku-polls project's domain model is vividly illustrated in the accompanying i
 
 The interplay among these entities is essential to comprehend the dynamics of the domain model:
 
-- A `Question` can encompass multiple `Choices`, establishing a one-to-many relationship.
+- A `Question` can encompass multiple `Choices`.
 - A `Choice` is inherently linked to a single parent `Question`.
-- `Vote` are inextricably tied to both a specific `Choice` and a particular `User`, effectively capturing the identity of the voter and the choice they endorsed.
-- A `User` can cast multiple `Votes` across a diverse array of `Choices` and `Questions`, reflecting their active participation in the polling system.
+- `Vote` are inextricably tied to both a specific `Choice` and a particular `User`.
+- A `User` can cast multiple `Votes` across a diverse array of `Choices` and `Questions`.
