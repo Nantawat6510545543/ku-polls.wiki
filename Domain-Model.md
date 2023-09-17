@@ -9,9 +9,9 @@ The ku-polls project's domain model is vividly illustrated in the accompanying i
 
 - `User`: The User entity embodies the user accounts permitted to participate in polls. It is built upon the foundation of Django's User model, offering a structured framework for user management.
 
-- `Vote`:This entity represents a user's vote for a specific 'Choice'. It intricately records both the user casting the vote and the choice they opt for.
+- `Vote`:This entity represents a user's vote for a specific `Choice`. It intricately records both the user casting the vote and the choice they opt for.
 
-- `Choice`: Here, we have an entity that signifies the options or selections users can choose from within a poll question. Intrinsically linked to a 'Question', it features attributes like 'choice_text' and diligently keeps track of the votes it accumulates, facilitated by the interconnected 'Vote' model.
+- `Choice`: Here, we have an entity that signifies the options or selections users can choose from within a poll question. Intrinsically linked to a `Question`, it features attributes like 'choice_text' and diligently keeps track of the votes it accumulates, facilitated by the interconnected 'Vote' model.
 
 - `Question`: This entity embodies a poll query that users can actively participate in. Additionally, it boasts function  to determine whether the question is open for voting or has already concluded.
 
