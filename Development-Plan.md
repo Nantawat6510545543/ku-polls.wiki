@@ -46,8 +46,13 @@ At the start of each iteration, the project pland and project requirements are r
 |           | The URLs of unpublished polls will be redirected. |
 |           | Application has separation of sensitive configuration data for security. |
 |           | Application has unit tests with automatic execution on GitHub. |
-|     3     | |
-|     4     | |
+|     3     | User can log in and out. |
+|           | Users that are logged in can cast one vote per poll and may modify their vote in a poll later.|
+|     4     | Review and update all poll questions. |
+|           | Create Installation.md file with setup instructions. |
+|           | Successfully complete a fresh GitHub clone and installation. |
+|           | Update README with "How to Run" section. |
+|           | Complete code cleanup using flake8. |
 
 
 ## Technology and Tools
