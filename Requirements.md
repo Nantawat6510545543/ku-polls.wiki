@@ -1,7 +1,6 @@
 # Functional Requirements:
 ## 1. Poll Creation:
-- 1.1. Authorized users can create polls featuring multiple-choice questions.
-- 1.2. Polls can have defined start and end dates or can remain open indefinitely.
+- 1.1. Polls can have defined start and end dates or can remain open indefinitely.
 
 ## 2. Poll Response:
 - 2.1. Logged-in users have the ability to answer poll questions within the designated open timeframe.
