@@ -1,4 +1,5 @@
 ## Goal
+The goal for this iteration is to enhance the user experience and functionality of the app by implementing various features related to user authentication, voting, and user interaction.
 
 ## Features
 1. Unauthenticated visitors cannot vote. In this case, a poll's detail page has a link to login.
